@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Juragan Konten</title>
+<meta name="claude:search" content="Halaman penjualan aplikasi Grog ChatGPT dari Juragan Konten: katalog 16 materi konten AI, generator ide konten, form pesan WhatsApp dan FAQ. Nuansa biru tua. Landing page produk digital berbahasa Indonesia.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* Satu kolom; katalog 2 kolom di layar lebar. Tema biru gelap tunggal. */
+:root{color-scheme:dark;--bg:#06101f;--panel:#0c1b33;--panel2:#10254a;--line:#22406e;--fg:#eef4ff;--mut:#a5b8d8;--blue:#2f7bff;--sky:#7cc4ff;--gold:#ffc857;--on:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 68px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.wrap{max-width:940px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:var(--sky)}
+h1,h2,h3{line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.3rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(1.45rem,4.5vw,2rem);font-weight:800}
+h3{font-size:1.02rem}
+p{margin:0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:8px 16px;flex-wrap:wrap;padding-block:10px}
+.brand{font-weight:800;margin-right:auto;color:var(--fg);text-decoration:none;display:flex;align-items:center;gap:8px}
+.brand b{background:var(--blue);border-radius:8px;padding:2px 7px;font-size:13px}
+nav{display:flex;gap:14px}
+nav a{color:var(--mut);text-decoration:none;font-weight:500;font-size:14px}
+nav a:hover{color:var(--fg)}
+@media(max-width:620px){nav{order:3;width:100%;justify-content:space-between}html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 100px)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:700 15px/1.2 inherit;font-family:inherit;border:1px solid transparent;border-radius:10px;padding:12px 18px;cursor:pointer;text-decoration:none;background:var(--blue);color:var(--on)}
+.btn:hover{filter:brightness(1.12)}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--fg)}
+.btn.sm{padding:8px 13px;font-size:13px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+section{padding-block:48px 8px}
+.lead{color:var(--mut);max-width:60ch;margin-top:12px}
+.hero{padding-block:56px 16px}
+.hero h1 span{color:var(--sky)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:28px;padding:16px 0 0;border-top:1px solid var(--line);list-style:none}
+.facts b{display:block;font-size:1.35rem;color:var(--gold)}
+.facts li{color:var(--mut);font-size:13px}
+.prog{margin-top:18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+progress{flex:1;min-width:120px;height:8px;accent-color:var(--blue)}
+.cat{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:700px){.cat{grid-template-columns:1fr}}
+.cat li{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.cat li.done{background:var(--panel2);border-color:var(--blue)}
+.ico{position:relative;flex:none;width:52px;height:52px;border-radius:10px;background:var(--panel2);border:1px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--sky)}
+.ico em{position:absolute;top:-6px;left:-6px;font-style:normal;background:var(--sky);color:var(--bg);border-radius:99px;min-width:20px;height:20px;display:grid;place-items:center;font-size:11px}
+.cat .txt{flex:1;min-width:0}
+.cat small{display:block;color:var(--mut);font-size:12.5px;line-height:1.45}
+.new{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:.08em;display:block}
+.cat .use{background:none;border:0;color:var(--sky);font:700 12.5px inherit;font-family:inherit;padding:4px 0 0;cursor:pointer}
+.cat input{width:22px;height:22px;accent-color:var(--blue);flex:none;cursor:pointer}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:18px;min-width:0}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:560px){.fields{grid-template-columns:1fr}}
+.full{grid-column:1/-1}
+label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+input[type=text],input[type=tel],input[type=number],select,textarea{width:100%;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:16px inherit;font-family:inherit}
+.err{color:var(--gold);font-size:13px;margin-top:8px;min-height:1em}
+#hasil h3{color:var(--sky);font-size:1.15rem;margin-bottom:8px}
+#hasil ol{padding-left:20px;margin:6px 0 14px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;font:13px/1.6 ui-monospace,Menlo,monospace;margin:6px 0 0}
+.bonus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+@media(max-width:700px){.bonus{grid-template-columns:1fr}}
+.bonus div{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--panel)}
+.bonus p{color:var(--mut);font-size:13.5px;margin-top:6px}
+.price{text-align:center;background:var(--panel2);border:2px solid var(--blue)}
+.price .num{font-size:clamp(2.6rem,11vw,4rem);font-weight:800;color:var(--gold);line-height:1.1;margin:6px 0}
+.price ul{list-style:none;padding:0;margin:14px auto;max-width:360px;text-align:left}
+.price li{padding:7px 0;border-bottom:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:13px 0}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--mut);margin-top:8px}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-block:24px 96px;color:var(--mut);font-size:13px}
+.num-wa{user-select:all;color:var(--fg);font-weight:700}
+.float{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:25;box-shadow:0 6px 20px #0008;border-radius:99px}
+.gaya{border:0;padding:0;margin:0;min-width:0}
+legend{font-size:13px;font-weight:700;margin-bottom:6px;padding:0}
+#gaya{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(max-width:480px){#gaya{grid-template-columns:1fr}}
+#gaya label{display:flex;gap:10px;align-items:flex-start;margin:0;border:1px solid var(--line);border-radius:10px;padding:10px;cursor:pointer;background:var(--bg)}
+#gaya label:has(:checked){border-color:var(--blue);background:var(--panel2)}
+#gaya input{accent-color:var(--blue);margin:3px 0 0;flex:none}
+#gaya small{display:block;color:var(--mut);font-weight:400;font-size:12px;line-height:1.45}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+ <a class="brand" href="#atas"><b>JK</b> Juragan Konten</a>
+ <nav><a href="#materi">Materi</a><a href="#generator">Generator</a><a href="#paket">Paket</a><a href="#faq">Tanya Jawab</a></nav>
+ <a class="btn sm" href="#pesan">Pesan</a>
+</div></header>
+
+<main class="wrap" id="atas">
+<div class="hero">
+ <h1>Bikin konten AI tanpa bingung mulai <span>dari mana</span></h1>
+ <p class="lead">Aplikasi Grog di ChatGPT dari Juragan Konten. Prompt-nya sudah disesuaikan untuk 16 jenis konten, dari fakta unik sampai video iklan produk.</p>
+ <div class="row"><a class="btn" href="#pesan">Pesan sekarang</a><a class="btn ghost" href="#generator">Coba generator ide</a></div>
+ <ul class="facts"><li><b>16</b>materi Grog</li><li><b>70 ribu</b>bonus prompt AI</li><li><b>3</b>bonus dalam paket</li></ul>
+</div>
+
+<section id="materi">
+ <h2>Materi utama: katalog Grog</h2>
+ <p class="lead">Centang materi yang sudah Anda pelajari. Tombol "Buat ide" membuka generator untuk materi itu.</p>
+ <div class="prog"><progress id="bar" max="16" value="0"></progress><span id="count">0 dari 16 selesai</span><button class="btn ghost sm" id="reset" type="button">Hapus centang</button></div>
+ <ul class="cat" id="cat"></ul>
+</section>
+
+<section id="generator">
+ <h2>Generator ide konten</h2>
+ <p class="lead">Pilih materi, tulis topik, lalu salin prompt-nya ke ChatGPT.</p>
+ <form class="box" id="gen" novalidate>
+  <div class="fields">
+   <div class="full"><label for="kat">Materi</label><select id="kat"></select></div>
+   <div class="full"><label for="topik" id="lblTopik">Topik atau produk</label><input type="text" id="topik" maxlength="120" placeholder="Contoh: kenapa madu tidak basi"></div>
+   <div class="full"><label for="judul">Judul konten (boleh kosong, diisi otomatis)</label><input type="text" id="judul" maxlength="150"></div>
+   <div class="full"><label for="desk">Deskripsi konten (boleh kosong, diisi otomatis)</label><textarea id="desk" rows="3" maxlength="600"></textarea></div>
+   <div class="full"><label for="jml">Jumlah adegan (bebas, kosongkan untuk otomatis)</label><input type="number" id="jml" min="1" step="1" inputmode="numeric" placeholder="Otomatis sesuai durasi"></div>
+   <fieldset class="full gaya"><legend>Gaya visual (pilih salah satu)</legend><div id="gaya"></div></fieldset>
+   <div><label for="platform">Platform</label><select id="platform"><option>TikTok</option><option>Instagram Reels</option><option>YouTube Shorts</option><option>Facebook Reels</option></select></div>
+   <div><label for="durasi">Durasi</label><select id="durasi"><option value="15">15 detik</option><option value="20">20 detik</option><option value="30" selected>30 detik</option><option value="60">60 detik</option><option value="90">90 detik</option><option value="120">120 detik</option><option value="180">180 detik</option><option value="240">240 detik</option><option value="300">300 detik</option></select></div>
+  </div>
+  <div class="row"><button class="btn" type="submit">Buat ide</button><button class="btn ghost" type="button" id="lain">Ide lain</button></div>
+  <p class="err" id="genErr" role="alert"></p>
+ </form>
+ <div class="box" id="hasil" aria-live="polite" hidden>
+  <h3 id="hJudul"></h3>
+  <p><b>Hook:</b> <span id="hHook"></span></p>
+  <ol id="hAlur"></ol>
+  <b>Prompt siap tempel</b><pre id="hPrompt"></pre>
+  <div class="row"><button class="btn" type="button" id="salin">Salin prompt</button></div>
+ </div>
+</section>
+
+<section id="bonus">
+ <h2>Bonus dalam paket</h2>
+ <div class="bonus">
+  <div><h3>70 ribu prompt AI</h3><p>Stok prompt tambahan untuk dipakai dan dimodifikasi sesuai niche Anda.</p></div>
+  <div><h3>Cara cuan produk digital</h3><p>Materi tentang cara menawarkan dan menjual produk digital.</p></div>
+  <div><h3>Belajar Canva</h3><p>Materi dasar membuat desain untuk konten dan promosi.</p></div>
+ </div>
+</section>
+
+<section id="paket">
+ <div class="box price">
+  <h2>Paket Juragan Konten</h2>
+  
+  <ul><li>Aplikasi Grog ChatGPT, 16 materi</li><li>Bonus 70 ribu prompt AI</li><li>Bonus cara cuan produk digital</li><li>Bonus belajar Canva</li></ul>
+  <a class="btn wa" data-msg="Halo Juragan Konten, saya mau pesan paket Grog.">Pesan lewat WhatsApp</a>
+ </div>
+</section>
+
+<section id="pesan">
+ <h2>Form pesanan</h2>
+ <p class="lead">Isi data, lalu WhatsApp terbuka dengan pesan yang sudah tersusun. Tekan kirim di WhatsApp untuk menyelesaikan.</p>
+ <form class="box" id="order" novalidate>
+  <div class="fields">
+   <div><label for="nama">Nama</label><input type="text" id="nama" autocomplete="name"></div>
+   <div><label for="hp">Nomor WhatsApp Anda</label><input type="tel" id="hp" autocomplete="tel" placeholder="08xxxxxxxxxx"></div>
+   <div class="full"><label for="catatan">Pertanyaan atau catatan (boleh kosong)</label><textarea id="catatan" rows="3"></textarea></div>
+  </div>
+  <div class="row"><button class="btn" type="submit">Susun pesan pesanan</button></div>
+  <p class="err" id="orderErr" role="alert"></p>
+  <div id="siap" hidden>
+   <pre id="pesanTeks"></pre>
+   <div class="row"><a class="btn" id="kirim" target="_blank" rel="noopener">Buka WhatsApp</a><button class="btn ghost" type="button" id="salinPesan">Salin pesan</button></div>
+  </div>
+ </form>
+</section>
+
+<section id="faq">
+ <h2>Tanya jawab</h2>
+ <details><summary>Apa yang saya dapat dalam paket ini?</summary><p>Aplikasi Grog ChatGPT untuk 16 materi, bonus 70 ribu prompt AI, materi cara cuan produk digital, dan belajar Canva.</p></details>
+ <details><summary>Apakah perlu akun ChatGPT?</summary><p>Ya, Grog dipakai di ChatGPT. Beberapa materi video juga memakai alat lain seperti Google Flow. Batas pemakaian dan biaya alat tersebut mengikuti ketentuan penyedianya.</p></details>
+ <details><summary>Bagaimana cara bayar dan mendapat aksesnya?</summary><p>Admin Juragan Konten menjelaskan cara pembayaran dan pengiriman akses lewat WhatsApp.</p></details>
+ <details><summary>Apakah pasti menghasilkan uang?</summary><p>Tidak ada jaminan penghasilan atau views. Hasil tergantung usaha, konsistensi, dan pasar Anda.</p></details>
+ <div class="row"><a class="btn ghost wa" data-msg="Halo Juragan Konten, saya mau bertanya tentang paket Grog.">Tanya Juragan Konten</a></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+ <p><b>Juragan Konten</b></p>
+ <p>WhatsApp: <span class="num-wa">082129111160</span> <button class="btn ghost sm" type="button" id="salinNo">Salin nomor</button></p>
+ <p>ChatGPT, Canva, dan Google Flow adalah produk milik perusahaan masing-masing. Juragan Konten tidak berafiliasi dengan mereka.</p>
+</div></footer>
+
+<a class="btn float wa" data-msg="Halo Juragan Konten, saya mau tanya.">Chat WhatsApp</a>
+
+<script>
+(function(){
+const WA='6282129111160';
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+document.querySelectorAll('.wa').forEach(a=>{a.href=wa(a.dataset.msg);a.target='_blank';a.rel='noopener'});
+const $=id=>document.getElementById(id);
+// [nama, deskripsi, label singkat, baru, peran, alur[3]]
+const M=[
+["Grog Fakta Unik","Konten edukatif, fakta menarik, dan sejarah dengan narator","FKT",0,"penulis naskah fakta unik bergaya narator",["Fakta yang bikin penasaran","Penjelasan sederhana dengan contoh visual","Kesimpulan dan pertanyaan untuk penonton"]],
+["Grog Objek Berbicara","Video objek yang bisa berdialog","OBJ",0,"penulis dialog untuk objek yang hidup dan berbicara",["Objek menyapa dengan keluhan lucu","Objek menjelaskan fakta tentang dirinya","Objek menutup dengan pesan singkat"]],
+["Grog Affiliate","Video affiliate untuk mempromosikan produk","AFF",0,"pembuat konten affiliate yang jujur tanpa klaim berlebihan",["Masalah sehari-hari calon pembeli","Demo produk menjawab masalah itu","Ajakan cek link produk"]],
+["Grog Design","Infografis dan poster promosi","DSG",0,"desainer infografis dan poster",["Judul besar yang mudah dibaca","Tiga poin utama dengan ikon","Ajakan bertindak di bagian bawah"]],
+["Grog Timelapse","Timelapse pembangunan atau restorasi","TML",0,"sutradara video timelapse dengan sudut kamera tetap",["Kondisi awal sebelum dikerjakan","Tahapan proses dari sudut yang sama","Hasil akhir dibandingkan kondisi awal"]],
+["Grog Iklan","Video iklan produk","IKL",0,"copywriter iklan video pendek tanpa klaim palsu",["Tampilkan masalah atau keinginan","Tunjukkan keunggulan nyata produk","Penawaran dan cara memesan"]],
+["Grog Drama Storyboard","Drama singkat dengan storyboard","DRM",0,"penulis storyboard drama pendek",["Konflik muncul sejak detik pertama","Ketegangan memuncak","Kejutan atau penyelesaian"]],
+["Grog Konsisten PRO","Film, PPDB, edukasi, dan sejarah dengan karakter konsisten","PRO",1,"sutradara yang menjaga wajah, pakaian, dan gaya karakter tetap sama di setiap adegan",["Kenalkan karakter dan latar","Karakter yang sama menjalani peristiwa utama","Penutup dan pesan"]],
+["Grog ASMR","Video ASMR untuk Shorts dan FB Pro dengan prompt siap tempel","ASM",0,"pembuat video ASMR dengan suara jernih tanpa musik",["Close-up tekstur benda","Aksi utama dengan suara yang detail","Gerakan penutup yang memuaskan"]],
+["Motion Control","Karakter AI berjoget memakai gerakan referensi","MCT",1,"pengarah gerak untuk karakter AI",["Karakter berpose pembuka","Rangkaian gerakan mengikuti irama","Pose penutup yang mudah diingat"]],
+["Ambil Prompt Video","Susun prompt dari video referensi, maksimal 20 detik","REF",0,"analis video yang membuat prompt baru terinspirasi gaya referensi tanpa menjiplak",["Catat pembuka dan sudut kamera","Catat gerakan, pencahayaan, dan tempo","Tulis versi orisinal dengan subjek berbeda"]],
+["Grog Avatar","Animasi lipsync dengan audio untuk presentasi dan edukasi","AVA",0,"penulis naskah presenter avatar dengan kalimat pendek yang enak diucapkan",["Avatar menyapa dan menyebut topik","Penjelasan dalam tiga kalimat","Ajakan mengikuti akun"]],
+["Grog Cinema","Film pendek AI dari satu ide sampai prompt video","CIN",1,"sutradara film pendek sinematik",["Adegan pembuka yang membangun suasana","Titik balik cerita","Gambar penutup yang membekas"]],
+["Grog Music","Lagu dan video klip animasi","MSC",1,"pencipta lagu dan sutradara video klip animasi",["Bait pembuka memperkenalkan suasana","Reff yang pendek dan diulang","Penutup dengan visual reff"]],
+["Grog Podcast","Podcast AI dengan pembawa acara yang konsisten","POD",1,"penulis naskah podcast dua pembawa acara yang konsisten",["Pembawa acara A melempar pertanyaan","Pembawa acara B menjawab dengan contoh","Rangkuman dan ajakan berkomentar"]],
+["Grog Rakit Miniatur","Video rakit miniatur","MIN",1,"sutradara video perakitan miniatur jarak dekat",["Semua komponen tertata di meja","Tangan merakit bagian demi bagian","Miniatur jadi diputar pelan"]]];
+const POLA=[
+ [t=>"Jarang yang tahu soal "+t,t=>"Tunggu, sudah tahu ini tentang "+t+"?"],
+ [t=>"Sebelum dan sesudah: "+t,t=>"Lihat perubahannya sampai akhir."],
+ [t=>"3 hal menarik tentang "+t,t=>"Nomor tiga paling sering terlewat."],
+ [t=>t+" dari sudut yang berbeda",t=>"Bagaimana kalau "+t+" bisa bercerita sendiri?"],
+ [t=>"Salah kaprah tentang "+t,t=>"Selama ini Anda mungkin mengira begini."]];
+let pola=0;
+// [nama, penjelasan, deskriptor untuk prompt]
+const G=[
+["Realistis","Seperti foto asli dari kamera","photorealistic, natural light, true-to-life textures"],
+["Sinematik","Seperti adegan film, cahaya dramatis","cinematic film look, dramatic lighting, shallow depth of field"],
+["Animasi 3D","Karakter bulat dan lucu ala film keluarga","stylized 3D animated family film, soft rounded characters, warm lighting"],
+["Anime","Gambar Jepang, garis tegas, warna cerah","Japanese anime, clean line art, cel shading, vivid colors"],
+["Kartun 2D","Datar dan sederhana, mudah dipahami","flat 2D cartoon, bold outlines, simple shapes"],
+["Cat air","Lembut seperti lukisan buku cerita","watercolor storybook illustration, soft washes, paper texture"],
+["Komik","Panel komik, bayangan tegas","comic book art, heavy ink, halftone shading"],
+["Claymation","Seperti boneka tanah liat","claymation stop-motion, handmade clay texture"],
+["Miniatur","Dunia kecil seperti maket","miniature diorama, tilt-shift, tiny detailed set"],
+["Dokumenter","Alami seperti liputan lapangan","documentary style, handheld camera, available light"],
+["Vintage","Nuansa foto lama untuk sejarah","vintage archival photo, sepia tones, film grain"],
+["Neon futuristik","Kota malam dengan lampu neon","futuristic neon cyberpunk, glowing lights, night scene"],
+["Fantasi epik","Megah seperti dunia dongeng","epic fantasy concept art, grand scale, magical atmosphere"],
+["Studio produk","Latar bersih, cocok untuk jualan","clean commercial studio product shot, softbox lighting, seamless backdrop"],
+["Infografis datar","Ikon dan bentuk rapi untuk menjelaskan","flat vector infographic, clean icons, clear hierarchy"],
+["Sketsa","Coretan pensil seperti gambar tangan","hand-drawn pencil sketch, visible strokes, paper background"]];
+G.forEach((g,i)=>{const l=document.createElement('label');l.innerHTML=`<input type="radio" name="gaya" value="${i}"${i?'':' checked'}><span>${i+1}. ${g[0]}<small>${g[1]}</small></span>`;$('gaya').appendChild(l)});
+// jenis suara tiap kategori, urut seperti M
+const S=['narasi','dialog','narasi','teks','tanpa','narasi','dialog','campur','tanpa','tanpa','ref','avatar','campur','lirik','podcast','tanpa'];
+const SUARA={
+narasi:['Narasi','Tulis narasi voice over lengkap untuk setiap adegan dalam Bahasa Indonesia.'],
+dialog:['Dialog','Tulis dialog lengkap untuk setiap adegan dalam Bahasa Indonesia, sebutkan nama tokoh yang berbicara.'],
+campur:['Narasi/Dialog','Tulis narasi atau dialog untuk setiap adegan dalam Bahasa Indonesia sesuai kebutuhan cerita.'],
+avatar:['Naskah avatar','Tulis ucapan avatar untuk setiap adegan dalam Bahasa Indonesia dengan kalimat pendek agar lipsync rapi.'],
+podcast:['Dialog','Tulis percakapan Pembawa Acara A dan B untuk setiap adegan dalam Bahasa Indonesia.'],
+lirik:['Lirik','Tulis lirik lagu untuk setiap adegan dalam Bahasa Indonesia, sebutkan juga genre dan tempo.'],
+teks:['Teks di gambar','Tidak perlu voice over. Tulis teks yang tampil di setiap adegan dalam Bahasa Indonesia.'],
+tanpa:['Narasi','Konten ini tanpa narasi secara default, tulis "Tanpa narasi" dan jelaskan suara atau efek suaranya. Jika ada teks atau ucapan yang muncul, gunakan Bahasa Indonesia.'],
+ref:['Narasi/Dialog','Jika video referensi berisi ucapan, tulis narasi atau dialog baru dalam Bahasa Indonesia. Jika tidak, tulis "Tanpa narasi".']};
+const store={get(){try{return JSON.parse(localStorage.getItem('jk-done'))||[]}catch(e){return[]}},set(v){try{localStorage.setItem('jk-done',JSON.stringify(v))}catch(e){}}};
+let done=new Set(store.get());
+M.forEach((m,i)=>{
+ const li=document.createElement('li');
+ li.innerHTML=`<span class="ico" aria-hidden="true"><em>${i+1}</em>${m[2]}</span><span class="txt">${m[3]?'<span class="new">BARU</span>':''}<h3>${m[0]}</h3><small>${m[1]}</small><button type="button" class="use" data-i="${i}">Buat ide →</button></span><input type="checkbox" data-i="${i}" aria-label="Tandai ${m[0]} selesai">`;
+ $('cat').appendChild(li);
+ $('kat').add(new Option((i+1)+'. '+m[0],i));
+});
+const boxes=[...document.querySelectorAll('#cat input')];
+function paint(){boxes.forEach((b,i)=>{b.checked=done.has(i);b.closest('li').classList.toggle('done',b.checked)});$('bar').value=done.size;$('count').textContent=done.size+' dari 16 selesai'}
+$('cat').addEventListener('change',e=>{const i=+e.target.dataset.i;e.target.checked?done.add(i):done.delete(i);store.set([...done]);paint()});
+$('reset').onclick=()=>{done.clear();store.set([]);paint()};
+paint();
+function label(){const r=$('kat').value==='10';$('lblTopik').textContent=r?'Gambarkan isi video referensi':'Topik atau produk';if(r&&+$('durasi').value>20)$('durasi').value='20'}
+$('kat').onchange=()=>{label();$('judul').value=$('desk').value='';$('hasil').hidden=true};
+$('durasi').onchange=label;
+$('cat').addEventListener('click',e=>{const b=e.target.closest('.use');if(!b)return;$('kat').value=b.dataset.i;label();$('judul').value=$('desk').value='';$('hasil').hidden=true;$('generator').scrollIntoView();$('topik').focus({preventScroll:true})});
+function buat(){
+ const t=$('topik').value.trim();
+ if(!t){$('genErr').textContent='Isi topik atau produk dulu, lalu tekan Buat ide.';$('topik').focus();return false}
+ $('genErr').textContent='';
+ const k=+$('kat').value,m=M[k],p=POLA[pola%POLA.length],d=+$('durasi').value,pf=$('platform').value,su=SUARA[S[k]];
+ const auto=p[0](t),judul=$('judul').value.trim()||auto.charAt(0).toUpperCase()+auto.slice(1),hook=p[1](t);
+ const desk=$('desk').value.trim()||`${m[1]} dengan topik ${t}, untuk ${pf} berdurasi ${d} detik.`;
+ const isi=$('jml').value.trim();
+ if($('jml').validity.badInput||(isi&&!/^[1-9]\d*$/.test(isi))){$('genErr').textContent='Jumlah adegan harus angka bulat mulai dari 1, atau kosongkan.';$('jml').focus();return false}
+ const n=+isi||Math.ceil(d/8),per=Math.round(d/n*10)/10,g=G[+document.querySelector('[name=gaya]:checked').value];
+ $('hJudul').textContent=judul;
+ $('hHook').textContent=hook;
+ $('hAlur').replaceChildren(...m[5].map(x=>{const li=document.createElement('li');li.textContent=x;return li}));
+ $('hPrompt').textContent=`1. Judul konten: ${judul}
+2. Deskripsi konten: ${desk}
+3. Jumlah Adegan: ${n}
+
+Bertindaklah sebagai ${m[4]}.
+Kategori: ${m[0]}
+Topik: ${t}
+Format: ${pf}, vertikal 9:16, total ${d} detik (sekitar ${per} detik per adegan).
+Gaya visual: ${g[0]} (${g[2]}). Pakai gaya ini di semua prompt gambar dan video.
+Hook pembuka: ${hook}
+Alur (bagi ke dalam ${n} adegan):
+- ${m[5].join('\n- ')}
+
+ATURAN BAHASA
+Semua narasi, dialog, lirik, ucapan, dan teks yang muncul di gambar atau video memakai Bahasa Indonesia, kecuali saya minta bahasa lain.
+
+ATURAN SUARA
+${su[1]}
+
+FORMAT JAWABAN
+Awali dengan:
+1. Judul konten:
+2. Deskripsi konten:
+3. Jumlah Adegan: ${n}
+
+Lalu tulis SEMUA ${n} adegan secara lengkap, dari Adegan 1 sampai Adegan ${n}, tanpa disingkat.${n>10?' Kirim 10 adegan per balasan, lalu lanjutkan saat saya ketik "lanjut" sampai selesai.':''} Susunan tiap adegan:
+
+Adegan [nomor] (waktu)
+a. Prompt gambar: deskripsi visual detail dalam bahasa Inggris (subjek, latar, komposisi, pencahayaan, gaya, rasio 9:16).
+b. Prompt video: gerakan subjek dan kamera dalam bahasa Inggris, dibuat dari gambar adegan tersebut. Ucapan atau teks di dalamnya ditulis persis dalam Bahasa Indonesia.
+c. ${su[0]}: dalam Bahasa Indonesia.
+
+Jaga karakter, gaya visual, dan warna tetap konsisten di semua adegan. Setelah adegan terakhir, tambahkan caption dan 5 hashtag berbahasa Indonesia. Pakai hanya fakta yang bisa diverifikasi dan tandai yang perlu dicek ulang.`;
+ $('hasil').hidden=false;return true}
+$('gen').onsubmit=e=>{e.preventDefault();if(buat())$('hasil').scrollIntoView({block:'nearest'})};
+$('lain').onclick=()=>{if($('topik').value.trim())pola++;buat()};
+function salinLama(teks){
+ const t=document.createElement('textarea');t.value=teks;t.readOnly=true;t.style.cssText='position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px';
+ document.body.appendChild(t);t.focus({preventScroll:true});t.select();t.setSelectionRange(0,teks.length);
+ let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+ t.remove();return ok}
+async function copy(btn,el){
+ const asli=btn.dataset.asli||(btn.dataset.asli=btn.textContent),teks=el.textContent;
+ let ok=salinLama(teks);
+ if(!ok){try{await navigator.clipboard.writeText(teks);ok=true}catch(e){}}
+ if(ok)btn.textContent='Tersalin';
+ else{const r=document.createRange();r.selectNodeContents(el);const x=getSelection();x.removeAllRanges();x.addRange(r);btn.textContent='Gagal, tahan teks lalu Salin'}
+ btn.focus({preventScroll:true});clearTimeout(btn.t);btn.t=setTimeout(()=>btn.textContent=asli,2500)}
+$('salin').onclick=e=>copy(e.target,$('hPrompt'));
+$('salinPesan').onclick=e=>copy(e.target,$('pesanTeks'));
+$('salinNo').onclick=e=>copy(e.target,document.querySelector('.num-wa'));
+$('order').onsubmit=e=>{e.preventDefault();
+ const n=$('nama').value.trim(),h=$('hp').value.replace(/[\s-]/g,''),c=$('catatan').value.trim();
+ const salah=!n?'Isi nama Anda.':!/^(\+?62|0)8\d{7,12}$/.test(h)?'Isi nomor WhatsApp yang benar, contoh 081234567890.':'';
+ $('orderErr').textContent=salah;$('siap').hidden=!!salah;if(salah)return;
+ const t=`Halo Juragan Konten, saya mau pesan paket Grog.\nNama: ${n}\nNo. WA: ${h}`+(c?`\nCatatan: ${c}`:'');
+ $('pesanTeks').textContent=t;$('kirim').href=wa(t);$('siap').scrollIntoView({block:'nearest'})};
+$('order').addEventListener('input',()=>{$('siap').hidden=true});
+})();
+</script>
+
+</body>
+</html>
